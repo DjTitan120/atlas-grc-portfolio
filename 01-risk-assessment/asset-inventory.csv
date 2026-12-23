@@ -1,0 +1,15 @@
+Asset_ID,Asset,Type,Owner,Classification,Criticality,Location
+A-01,CAD design files and product IP,Data,Engineering Lead,Confidential,High,PDM vault on file server
+A-02,E-commerce storefront and customer database,System/Data,Sales Manager,Confidential (PII),High,Cloud hosted (Shopify style SaaS)
+A-03,"Payment processing (outsourced, no card storage)",Service,Finance Lead,Restricted (PCI scope SAQ A),High,Stripe
+A-04,"ERP system (inventory, orders, BOMs)",System,Operations Manager,Internal,High,On premises server
+A-05,"Microsoft 365 tenant (email, Teams, OneDrive)",Service,IT Manager,Internal,High,Cloud
+A-06,"Production equipment controllers (CNC, laser cutter, powder coat)",OT System,Production Supervisor,Internal,High,Shop floor network
+A-07,Warehouse shipping stations and label printers,System,Warehouse Lead,Internal,Medium,Warehouse
+A-08,Employee laptops and workstations (50),Endpoint,IT Manager,Internal,Medium,Office and remote
+A-09,File server and NAS shared drives,System/Data,IT Manager,Internal,High,Server closet
+A-10,"Firewall, switches, and Wi-Fi network",Network,IT Manager,Internal,High,Server closet / office
+A-11,Supplier ordering and EDI connections,Service,Operations Manager,Internal,Medium,Cloud / email
+A-12,HR and payroll system (employee PII and banking),System/Data,HR Lead,Confidential (PII),High,Cloud SaaS
+A-13,Backups (NAS snapshots and cloud backup),System,IT Manager,Internal,High,NAS + cloud
+A-14,Finished goods inventory (PC cases),Physical,Warehouse Lead,Internal,Medium,Warehouse

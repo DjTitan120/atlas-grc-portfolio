@@ -1,0 +1,7 @@
+id,finding,nist_csf_2_0,severity,owner,due
+F-01,Backups run but restores have never been tested,PR.DS-11,High,IT Manager,30 days
+F-02,Office and production share one flat network,PR.IR-01,High,IT Manager with Production Supervisor,60 days for design
+F-03,MFA and shared accounts leave identity gaps,PR.AA-03 and PR.AA-01,High,IT Manager with department managers,"30 days, with enforcement"
+F-04,Logs exist but nobody reviews them,DE.CM-01 and DE.CM-03,High,IT Manager,60 days for review and EDR
+F-05,Payment changes rely on informal practice,GV.PO-01 and ID.RA-09,High,"Finance Lead, with IT checking email authenticity",30 days for written policy
+F-06,No incident or recovery plan on paper,RS.MA-01 and RC.RP-01,High,IT Manager,30 days for plan and tabletop
